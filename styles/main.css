@@ -1,0 +1,219 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.container{
+    max-width: 1250px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+.asosiy{
+    padding: 23px 0 0 0;
+    background-image: url(../images/Rectangle.png);
+    background-position-x: right;
+    background-repeat: no-repeat;
+    overflow:hidden;
+}
+.korzin{
+    position: relative;
+}
+.navbar{
+    width: 100%;
+}
+.group3{
+    position: absolute;
+    right: -10px;
+    top: -10px;
+
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.social{
+    display: flex;
+    align-items: center;
+}
+.tel{
+     display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.tel1{
+     display: flex;
+    align-items: center;
+    gap: 13px;
+}
+.hr {
+    border: 1px solid #E4E5E6;
+    width: 1px;
+    height: 43px;
+    margin: 0 40px;
+    opacity: 0.4;
+}
+.linkel{
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+.links{
+    display: flex;
+    gap: 40px;
+}
+.link{
+    color: #222124;
+}
+.span{
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+
+}
+.subtittle{
+    
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+
+}
+@media screen and (max-width:1180px) {
+    .links{
+        display: none;
+    }
+    .social{
+        display: none;
+    }
+    .asosiy{
+      background: none;
+    }
+}
+.btn{
+    background-color: transparent;
+    border: none;
+}
+@media screen and (min-width:1180px) {
+    .menu{
+        display: none;
+    }
+    .btn{
+        display: none;
+    }
+    
+.boxes{
+    width: 114%;}
+}
+
+.row2{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.tittle{
+    
+    font-family: "Montserrat", sans-serif;
+font-weight: 900;
+font-size: 70px;
+line-height: 75px;
+margin-bottom: 14px;
+
+}
+.rsubtittle{
+    width: 90%;
+    font-family: "Montserrat", sans-serif;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0px;
+margin-bottom: 60px;
+
+}
+
+.burger{
+    width: 120% ;
+}
+@media screen and (min-width:1222px) {
+    .right{
+    width: 60%;
+}
+.left{
+    width: 40%;
+}
+
+}
+@media screen and (max-width:1222px) {
+.right{
+    order: 1;
+}
+.left{
+    order: 2;
+}
+}
+@media screen and (min-width:662px) {
+    .img{
+    display: flex;
+    gap: 40px;
+}
+
+}
+@media screen and (max-width:662px) {
+.tittle{
+    font-size: 50px;
+}
+
+.rsubtittle{
+font-size: 16px;
+
+}
+}
+.right{
+    margin-top: 63px;
+    overflow: hidden;
+}
+.left{
+    margin-top: 113px;
+}
+.box{
+    padding: 20px 30px ;
+    height: 200px;
+    width: 255px;
+    background-image: url('../images/41\ копия\ 22.png');
+    background-repeat: no-repeat;
+}
+.fire{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    padding: 10px 22px;
+    background-color: #FFFFFF34;
+    border: none;
+    border-radius: 19px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+    cursor: pointer;
+    margin-bottom: 56px;
+}
+.pitsa{
+    margin-left: 10px;
+}
+.box1{
+    padding: 20px 30px ;
+    height: 200px;
+    width: 255px;
+    background-image: url('../images/max\ kvadrat\ menu\ -\ печать\ 2.png');
+    background-repeat: no-repeat;
+}
+.boxes{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
